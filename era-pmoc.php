@@ -3,7 +3,7 @@
 Plugin Name:  Payment Method Order Column
 Plugin URI:   https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
 Description:  Add a column to to oder list to filter orders by payment method
-Version:      1.6.3
+Version:      1.6.4
 Author:       Eraclito - Alessio Rosi 
 Author URI:   https://www.eraclito.it
 License:      GPL2
@@ -15,7 +15,7 @@ Domain Path:  /languages
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-define('ERPMOC_VERSION', '1.6.1');
+define('ERPMOC_VERSION', '1.6.4');
 
 // register_activation
 function er_pmoc_activation() {
@@ -35,7 +35,7 @@ register_deactivation_hook(__FILE__, 'er_pmoc_deactivation');
 function er_pmoc_filter_manage_edit_shop_order_columns( $columns ) {    
     // Add new column after order status (4) column
     return array_slice( $columns, 0, 4, true )
-    + array( 'order_payment_method' => __( 'Metodo di Pagamento', 'woocommerce' ) )
+    + array( 'order_payment_method' => __( 'Payment methods', 'woocommerce' ) )
     + array_slice( $columns, 4, NULL, true );
 }
 add_filter( 'manage_edit-shop_order_columns', 'er_pmoc_filter_manage_edit_shop_order_columns', 10, 1 );
@@ -117,7 +117,7 @@ function er_pmoc_action_restrict_manage_posts( $post_type, $which ) {
 
         // Create a drop-down list 
         $dropdown= '<select name="' . $filter_id . '">
-        <option value="">' . __( 'Metodo di pagamento', 'woocommerce' ) . '</option>';
+        <option value="">' . __( 'Payment methods', 'woocommerce' ) . '</option>';
 
        // foreach ( $available_gateways as $key => $available_gateway ) {
        	foreach ( $available_gateways as $key ) {
