@@ -3,7 +3,7 @@
 Plugin Name:  Payment Method Order Column
 Plugin URI:   https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
 Description:  Add a column to to oder list to filter orders by payment method
-Version:      1.6.6
+Version:      1.6.8
 Author:       Eraclito - Alessio Rosi 
 Author URI:   https://www.eraclito.it
 License:      GPL2
@@ -15,7 +15,7 @@ Domain Path:  /languages
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-define('ERPMOC_VERSION', '1.6.5');
+define('ERPMOC_VERSION', '1.6.8');
 
 // register_activation
 function er_pmoc_activation() {
@@ -109,8 +109,7 @@ function er_pmoc_action_restrict_manage_posts( $post_type, $which ) {
     if ( $post_type === 'shop_order' && $pagenow === 'edit.php' ) {
         // Filter ID
         $filter_id  = 'filter-by-payment';
-    $payment_filter= isset($_GET[$filter_id]) ? sanitize_text_field($_GET[$filter_id]) : '';
-
+        $payment_filter= isset($_GET[$filter_id]) ? sanitize_text_field($_GET[$filter_id]) : '';
         $current    = isset( $payment_filter ) ? $payment_filter : '';
         
         // Get available gateways wp_kses_data()
@@ -160,7 +159,6 @@ function er_pmoc_filter_request( $vars ) {
     // Filter ID
     $filter_id = 'filter-by-payment';
     $payment_filter= isset($_GET[$filter_id]) ? sanitize_text_field($_GET[$filter_id]) : '';
-
 
     // Only on WooCommerce admin orders list
     if ( $pagenow == 'edit.php' && 'shop_order' === $typenow && isset($payment_filter ) && ! empty( $payment_filter ) ) {
