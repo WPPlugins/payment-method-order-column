@@ -2,9 +2,9 @@
 Contributors: alessio.rosi
 Tags: woocommerce orders columns
 Requires at least: 5.8
-Tested up to: 6.3.1
+Tested up to: 6.5.3
 Requires PHP: 7
-Stable tag: 1.6.9
+Stable tag: 1.7.0
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -25,4 +25,11 @@ Just install by wordpress plugin directory or download the plugin and upload to 
 = 1.6.9 =
 * Woocommerce 8.2 compatibility check
 * Another change.
+
+= 1.7.0 =
+* Wordpress 6.5.3 compatibility check
+* Woocommerce 8.8.3 compatibility check
+* Minor bug fixes.
+
+
 
