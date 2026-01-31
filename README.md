@@ -1,3 +1,16 @@
+=== Payment Method Order Column ===
+Contributors: alessio.rosi
+Tags: woocommerce orders columns
+Requires at least: 5.8
+Tested up to: 6.9
+Requires PHP: 7.4
+Stable tag: 3.0.2
+License: GPL2
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+The Plugin add a column to to oder list in the admin interface to filter and sort orders by payment method
+
+== Description ==
 # Colonna Metodo di Pagamento Ordini
 
 Plugin WordPress per WooCommerce che aggiunge una colonna personalizzabile per visualizzare e filtrare gli ordini in base al metodo di pagamento.
@@ -17,7 +30,7 @@ Plugin WordPress per WooCommerce che aggiunge una colonna personalizzabile per v
 
 - WordPress 5.0 o superiore
 - WooCommerce 4.0 o superiore
-- PHP 7.2 o superiore
+- PHP 7.4 o superiore
 - WooCommerce testato fino alla versione 10.3.4
 
 ## Installazione
@@ -120,9 +133,13 @@ Per supporto e segnalazioni:
 
 - **Email**: info@eraclito.it
 - **Sito**: https://www.eraclito.it
-- **Plugin URI**: https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
+- **Plugin URI**: https://www.eraclito.it/metodo-di-pagamento-negli-ordini-di-woocommerce/
 
 ## Changelog
+
+### 3.0.2 (2026-01-01)
+- ✨ Compatibilità Wordpress 6.9
+- ✨ Compatibilità WooCommerce 10.4.3
 
 ### 3.0.0 (2025-01-06)
 - ✨ Aggiunto supporto HPOS completo
@@ -152,4 +169,12 @@ GPL2 - https://www.gnu.org/licenses/gpl-2.0.html
 ## Credits
 
 Sviluppato da **Eraclito - Alessio Rosi**
-© 2025 Eraclito. Tutti i diritti riservati.
+© 2025 Eraclito. 
+
+
+== Installation ==
+Just install by wordpress plugin directory or download the plugin and upload to your wordpress site
+
+== Screenshots ==
+1. The new column with payment method
+2. Sortable and filerable column
