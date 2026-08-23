@@ -2,9 +2,9 @@
 Contributors: alessio.rosi
 Tags: woocommerce orders columns
 Requires at least: 5.8
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -31,7 +31,7 @@ Plugin WordPress per WooCommerce che aggiunge una colonna personalizzabile per v
 - WordPress 5.0 o superiore
 - WooCommerce 4.0 o superiore
 - PHP 7.4 o superiore
-- WooCommerce testato fino alla versione 10.3.4
+- WooCommerce testato fino alla versione 11.0.1
 
 ## Installazione
 
@@ -136,6 +136,10 @@ Per supporto e segnalazioni:
 - **Plugin URI**: https://www.eraclito.it/metodo-di-pagamento-negli-ordini-di-woocommerce/
 
 ## Changelog
+
+### 3.0.3 (2026-08-23)
+- ✨ Compatibilità Wordpress 7.1
+- ✨ Compatibilità WooCommerce 11.0.1
 
 ### 3.0.2 (2026-01-01)
 - ✨ Compatibilità Wordpress 6.9
