@@ -4,7 +4,7 @@ Tags: woocommerce, orders, payment method, order column, hpos
 Requires at least: 5.0
 Tested up to: 7.1.5
 Requires PHP: 7.4
-Stable tag: 3.1.1
+Stable tag: 3.1.2
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -26,7 +26,7 @@ Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.3.1.
 
 = More plugins by Eraclito =
 
-* [Pause Sales for WooCommerce](https://wordpress.org/plugins/eraclito-woo-pause-sales/) - pause WooCommerce sales and show a custom banner message to your customers.
+* [Pause Sales on Woo](https://wordpress.org/plugins/pause-sales-on-woo/) - pause WooCommerce sales and show a custom banner message to your customers.
 * [Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached.
 * [Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce.
 
@@ -50,6 +50,10 @@ The filter lists every registered payment gateway, including disabled ones, so o
 3. The settings page: customize the icon of each payment method
 
 == Changelog ==
+
+= 3.1.2 =
+* Completed the Italian translation (missing strings added).
+* Fixed links and name of the Pause Sales on Woo plugin in the readme.
 
 = 3.1.1 =
 * Version bump.
@@ -77,6 +81,9 @@ The filter lists every registered payment gateway, including disabled ones, so o
 * Code refactoring
 
 == Upgrade Notice ==
+
+= 3.1.2 =
+Translation and readme fixes.
 
 = 3.1.1 =
 Maintenance release.
